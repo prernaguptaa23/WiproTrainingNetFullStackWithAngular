@@ -1,0 +1,152 @@
+step-by-step Angular working:
+
+---
+
+### 1. **Root Component (`app.component.ts`)**
+
+* This is the **main starting point** of your Angular app.
+* It acts like the **frame or container** that holds the whole app.
+* It loads the Event component inside it so you can see and interact with events on the screen.
+
+---
+
+### 2. **Angular Module (`app.module.ts`)**
+
+* Think of this as the **main organizer**.
+* It tells Angular which components and modules to use in your app.
+* It also tells Angular which component to start with (usually the root component).
+
+---
+
+### 3. **Event Component (`event.ts`)**
+
+* This is where the **event-related user interface and logic live**.
+* It shows the list of events.
+* Lets users add new events, edit existing ones, or delete events.
+* Handles all the button clicks and input fields related to events.
+
+---
+
+### 4. **Event Template (`event.html`)**
+
+* This file contains the **HTML code** — the structure and layout you see on the page.
+* It has forms and buttons connected to the Event Component logic.
+* Displays event data using Angular features like loops and conditionals.
+
+---
+
+### 5. **Event Service (`event.service.ts`)**
+
+* This file handles all the **communication with the backend server**.
+* It sends requests to get the list of events, add new ones, update, or delete events.
+* Keeps your UI code clean by separating API calls.
+
+---
+
+### 6. **Backend Server (Outside Angular project)**
+
+* This is a **separate program/server** that actually stores and manages event data.
+* It exposes **API endpoints** (like `/events`) that your Angular service calls.
+* Handles database operations like saving, updating, or deleting events.
+* Sends data back to your Angular app as responses.
+
+---
+
+### How it all works together — Step by Step:
+
+1. **App starts**: Angular loads the root component (`app.component.ts`).
+
+2. **Root component loads Event component**: So the event UI appears.
+
+3. **Event component asks service for events**: It calls a method in the service to fetch event data from the backend.
+
+4. **Service sends HTTP GET request**: The backend receives the request and sends back the event list.
+
+5. **Event component displays the event list**: The user sees all current events on the screen.
+
+6. **User interacts (add/edit/delete)**: User fills a form or clicks buttons.
+
+7. **Event component calls service method**: To send data or actions to backend via HTTP POST/PUT/DELETE.
+
+8. **Backend processes and updates database**: Saves new events or updates existing ones.
+
+9. **Backend responds with success**: Service gets confirmation.
+
+10. **Event component reloads events list**: To show updated data to the user.
+
+---
+
+### In short:
+
+| File                 | What it does                                    |
+| -------------------- | ----------------------------------------------- |
+| `app.component.ts`   | Starts app and loads event UI                   |
+| `app.module.ts`      | Organizes app, imports modules, bootstraps root |
+| `event.ts`           | Handles event logic and user interaction        |
+| `event.html`         | Displays the event UI on the screen             |
+| `event.service.ts`   | Talks to backend APIs to get/save event data    |
+| Backend server files | Store and manage data, respond to API calls     |
+
+---
+
+
+
+
+DIAGRAM EXPLANATION
+
+
++--------------------+                      +---------------------+
+|                    |                      |                     |
+|   Angular Frontend  |                      |    Backend Server    |
+|                    |                      |                     |
++--------------------+                      +---------------------+
+          |                                           |
+          |  (1) App starts, Angular bootstraps       |
+          |      root component (app.component.ts)   |
+          |------------------------------------------>|
+          |                                           |
+          | (2) Root loads Event component            |
+          |     (event.ts + event.html)               |
+          |------------------------------------------>|
+          |                                           |
+          | (3) Event component calls Event Service   |
+          |     (event.service.ts) to get event list  |
+          |------------------------------------------>|
+          |                                           |
+          | (4) Service sends HTTP GET to backend API |
+          |------------------------------------------>|
+          |                                           |
+          |                           Backend API     |
+          |<------------------------------------------|
+          |     Responds with event data (JSON)       |
+          |                                           |
+          | (5) Service passes data to Event component |
+          |<------------------------------------------|
+          |                                           |
+          | (6) Event component displays events on UI |
+          |                                           |
+          | (7) User adds/edits/deletes an event      |
+          |                                           |
+          | (8) Event component calls Service method  |
+          |     to send HTTP POST/PUT/DELETE          |
+          |------------------------------------------>|
+          |                                           |
+          |                Backend updates DB         |
+          |<------------------------------------------|
+          |       Responds with success confirmation  |
+          |                                           |
+          | (9) Event component reloads event list    |
+          |                                           |
+
+Explanation:
+Frontend files: app.component.ts, event.ts, event.html, event.service.ts
+
+Backend files: API server files, database models, controllers (outside Angular project)
+
+Data flows from frontend → backend via HTTP calls and back
+
+Components handle UI & user interaction
+
+Services handle API communication
+
+Backend manages data persistence and business logic

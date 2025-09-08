@@ -1,0 +1,15 @@
+C:\WiproTraining\Day7\ExtensionMethod\obj\Debug\net9.0\ExtensionMethod.GeneratedMSBuildEditorConfig.editorconfig
+C:\WiproTraining\Day7\ExtensionMethod\obj\Debug\net9.0\ExtensionMethod.AssemblyInfoInputs.cache
+C:\WiproTraining\Day7\ExtensionMethod\obj\Debug\net9.0\ExtensionMethod.AssemblyInfo.cs
+C:\WiproTraining\Day7\ExtensionMethod\obj\Debug\net9.0\ExtensionMethod.csproj.CoreCompileInputs.cache
+C:\WiproTraining\Day7\ExtensionMethod\obj\Debug\net9.0\ExtensionMethod.sourcelink.json
+C:\WiproTraining\Day7\ExtensionMethod\bin\Debug\net9.0\ExtensionMethod.exe
+C:\WiproTraining\Day7\ExtensionMethod\bin\Debug\net9.0\ExtensionMethod.deps.json
+C:\WiproTraining\Day7\ExtensionMethod\bin\Debug\net9.0\ExtensionMethod.runtimeconfig.json
+C:\WiproTraining\Day7\ExtensionMethod\bin\Debug\net9.0\ExtensionMethod.dll
+C:\WiproTraining\Day7\ExtensionMethod\bin\Debug\net9.0\ExtensionMethod.pdb
+C:\WiproTraining\Day7\ExtensionMethod\obj\Debug\net9.0\ExtensionMethod.dll
+C:\WiproTraining\Day7\ExtensionMethod\obj\Debug\net9.0\refint\ExtensionMethod.dll
+C:\WiproTraining\Day7\ExtensionMethod\obj\Debug\net9.0\ExtensionMethod.pdb
+C:\WiproTraining\Day7\ExtensionMethod\obj\Debug\net9.0\ExtensionMethod.genruntimeconfig.cache
+C:\WiproTraining\Day7\ExtensionMethod\obj\Debug\net9.0\ref\ExtensionMethod.dll

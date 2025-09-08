@@ -1,0 +1,6 @@
+@HRISApi_HostAddress = http://localhost:5048
+
+GET {{HRISApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

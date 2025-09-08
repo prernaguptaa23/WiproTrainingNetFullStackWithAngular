@@ -1,0 +1,20 @@
+﻿@model IEnumerable<MVCExample.Data.Doctor>
+
+<table class="table table-striped">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Specialization</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Id</td>
+            <td>@item.Name</td>
+            <td>@item.Specialization</td>
+            <td><a href="http://localhost:5161/Doctors/Delete?id=@item.Id">Delete</a></td>
+            <td><a href="http://localhost:5161/Doctors/Edit?id=@item.Id">Edit</a></td>
+        </tr>
+    }
+
+</table>

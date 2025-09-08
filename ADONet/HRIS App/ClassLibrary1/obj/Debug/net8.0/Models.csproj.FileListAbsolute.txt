@@ -1,0 +1,12 @@
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\bin\Debug\net8.0\Models.deps.json
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\bin\Debug\net8.0\Models.dll
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\bin\Debug\net8.0\Models.pdb
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\obj\Debug\net8.0\Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\obj\Debug\net8.0\Models.AssemblyInfoInputs.cache
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\obj\Debug\net8.0\Models.AssemblyInfo.cs
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\obj\Debug\net8.0\Models.csproj.CoreCompileInputs.cache
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\obj\Debug\net8.0\Models.sourcelink.json
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\obj\Debug\net8.0\Models.dll
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\obj\Debug\net8.0\refint\Models.dll
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\obj\Debug\net8.0\Models.pdb
+C:\WiproTraining\ADONet\HRIS App\ClassLibrary1\obj\Debug\net8.0\ref\Models.dll

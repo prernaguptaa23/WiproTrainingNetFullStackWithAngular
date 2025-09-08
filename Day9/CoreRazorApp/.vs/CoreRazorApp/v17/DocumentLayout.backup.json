@@ -1,0 +1,875 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\WiproTraining\\Day9\\CoreRazorApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\views\\doctors\\getdoctorsbyexperience.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\views\\doctors\\getdoctorsbyexperience.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\controllers\\doctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\welcome.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\welcome.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\models\\orgclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\models\\orgclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\views\\doctors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\views\\doctors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\models\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\models\\mongodbsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\mvcexample.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\mvcexample.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|c:\\wiprotraining\\day9\\corerazorapp\\mvcexample\\models\\orgcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A63BB98-E2F5-4CFC-920F-2BD475EF6145}|MVCExample\\MVCExample.csproj|solutionrelative:mvcexample\\models\\orgcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\models\\orgcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\models\\orgcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\models\\orgclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\models\\orgclasses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\emp\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\emp\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\emp\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\emp\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\emp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\emp\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\emp\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\emp\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\dept\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\dept\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\dept\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\dept\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\dept\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\dept\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\emp\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\emp\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\emp\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\emp\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\emp\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\emp\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\emp\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\emp\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\emp\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\emp\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\emp\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\emp\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\dept\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\dept\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\dept\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\dept\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\dept\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\dept\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\dept\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\dept\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\dept\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\dept\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\dept\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\dept\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\dept\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\dept\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\org\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\org\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\org\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\org\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\org\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\org\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\org\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\org\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\org\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\org\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\org\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\org\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\org\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\org\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\org\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\org\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\org\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\org\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\pages\\org\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\pages\\org\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\migrations\\20250801190826_orginitial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\migrations\\20250801190826_orginitial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\corerazorapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\corerazorapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|c:\\wiprotraining\\day9\\corerazorapp\\corerazorapp\\migrations\\20250802053550_fourth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6DBACBC-C3B4-4D51-8D7E-9615DB9F295D}|CoreRazorApp\\CoreRazorApp.csproj|solutionrelative:corerazorapp\\migrations\\20250802053550_fourth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 251,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Program.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Program.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Program.cs",
+              "RelativeToolTip": "MVCExample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:00:25.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "MVCExample\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "MVCExample\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-06T03:52:04.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetDoctorsByExperience.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Views\\Doctors\\GetDoctorsByExperience.cshtml",
+              "RelativeDocumentMoniker": "MVCExample\\Views\\Doctors\\GetDoctorsByExperience.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Views\\Doctors\\GetDoctorsByExperience.cshtml",
+              "RelativeToolTip": "MVCExample\\Views\\Doctors\\GetDoctorsByExperience.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-06T03:51:45.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoctorsController.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Controllers\\DoctorsController.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Controllers\\DoctorsController.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Controllers\\DoctorsController.cs",
+              "RelativeToolTip": "MVCExample\\Controllers\\DoctorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T08:59:58.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Models\\Doctor.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Models\\Doctor.cs",
+              "RelativeToolTip": "MVCExample\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T04:05:10.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MVCExample\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MVCExample\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-05T03:55:42.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "welcome.html",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\welcome.html",
+              "RelativeDocumentMoniker": "MVCExample\\welcome.html",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\welcome.html",
+              "RelativeToolTip": "MVCExample\\welcome.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-05T03:50:29.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrgClasses.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Models\\OrgClasses.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Models\\OrgClasses.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Models\\OrgClasses.cs",
+              "RelativeToolTip": "MVCExample\\Models\\OrgClasses.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T10:13:48.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVCExample\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVCExample\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T08:59:06.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Views\\Doctors\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCExample\\Views\\Doctors\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Views\\Doctors\\Index.cshtml",
+              "RelativeToolTip": "MVCExample\\Views\\Doctors\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T09:00:18.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Views\\Patients\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCExample\\Views\\Patients\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Views\\Patients\\Index.cshtml",
+              "RelativeToolTip": "MVCExample\\Views\\Patients\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T08:58:31.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVCExample\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAxwBsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:34:23.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\appsettings.json",
+              "RelativeDocumentMoniker": "MVCExample\\appsettings.json",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\appsettings.json",
+              "RelativeToolTip": "MVCExample\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-02T10:12:14.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MongoDbSettings.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Models\\MongoDbSettings.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Models\\MongoDbSettings.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Models\\MongoDbSettings.cs",
+              "RelativeToolTip": "MVCExample\\Models\\MongoDbSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:19:00.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MVCExample.csproj",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\MVCExample.csproj",
+              "RelativeDocumentMoniker": "MVCExample\\MVCExample.csproj",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\MVCExample.csproj",
+              "RelativeToolTip": "MVCExample\\MVCExample.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-04T09:12:38.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrgContext.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Models\\OrgContext.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Models\\OrgContext.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Models\\OrgContext.cs",
+              "RelativeToolTip": "CoreRazorApp\\Models\\OrgContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T18:17:27.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrgContext.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Models\\OrgContext.cs",
+              "RelativeDocumentMoniker": "MVCExample\\Models\\OrgContext.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\MVCExample\\Models\\OrgContext.cs",
+              "RelativeToolTip": "MVCExample\\Models\\OrgContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T10:14:30.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Create.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Emp\\Create.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Create.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Emp\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T20:00:57.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "orgClasses.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Models\\orgClasses.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Models\\orgClasses.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Models\\orgClasses.cs",
+              "RelativeToolTip": "CoreRazorApp\\Models\\orgClasses.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T18:09:13.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Emp\\Create.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Create.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Emp\\Create.cshtml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:00:57.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Index.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Emp\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Index.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Emp\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T20:00:58.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Emp\\Index.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Index.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Emp\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:00:58.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Dept\\Index.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Index.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Dept\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:55:17.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Index.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Dept\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Index.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Dept\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBJwCYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T19:55:17.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Dept\\Create.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Create.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Dept\\Create.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBYAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:55:15.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Program.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Program.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Program.cs",
+              "RelativeToolTip": "CoreRazorApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:00:11.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20250802053550_fourth.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Migrations\\20250802053550_fourth.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Migrations\\20250802053550_fourth.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Migrations\\20250802053550_fourth.cs",
+              "RelativeToolTip": "CoreRazorApp\\Migrations\\20250802053550_fourth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwCQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T05:35:50.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Emp\\Delete.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Delete.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Emp\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:00:57.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Emp\\Delete.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Delete.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Emp\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T20:00:57.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Emp\\Details.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Details.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Emp\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:00:57.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Details.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Emp\\Details.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Details.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Emp\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T20:00:57.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Emp\\Edit.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Edit.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Emp\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T20:00:57.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Emp\\Edit.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Emp\\Edit.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Emp\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T20:00:57.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Dept\\Delete.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Delete.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Dept\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:55:16.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Dept\\Delete.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Delete.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Dept\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T19:55:16.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Dept\\Details.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Details.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Dept\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:55:16.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Details.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Dept\\Details.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Details.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Dept\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T19:55:16.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Dept\\Edit.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Edit.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Dept\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:55:15.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Dept\\Edit.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Edit.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Dept\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T19:55:15.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Create.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Dept\\Create.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Dept\\Create.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Dept\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T19:55:15.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Org\\Edit.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Edit.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Org\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T19:37:10.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Index.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Org\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Index.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Org\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T19:37:12.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Org\\Index.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Index.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Org\\Index.cshtml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:37:12.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Org\\Edit.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Edit.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Org\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:37:11.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Org\\Delete.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Delete.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Org\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:37:11.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Org\\Delete.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Delete.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Org\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T19:37:11.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Org\\Details.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Details.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Org\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:37:11.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Details.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Org\\Details.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Details.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Org\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T19:37:11.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Org\\Create.cshtml.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Create.cshtml.cs",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Org\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:37:10.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Create.cshtml",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Pages\\Org\\Create.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Pages\\Org\\Create.cshtml",
+              "RelativeToolTip": "CoreRazorApp\\Pages\\Org\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T19:37:10.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20250801190826_OrgInitial.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Migrations\\20250801190826_OrgInitial.cs",
+              "RelativeDocumentMoniker": "CoreRazorApp\\Migrations\\20250801190826_OrgInitial.cs",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\Migrations\\20250801190826_OrgInitial.cs",
+              "RelativeToolTip": "CoreRazorApp\\Migrations\\20250801190826_OrgInitial.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T19:08:26.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\appsettings.json",
+              "RelativeDocumentMoniker": "CoreRazorApp\\appsettings.json",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\appsettings.json",
+              "RelativeToolTip": "CoreRazorApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-30T07:14:21.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CoreRazorApp.csproj",
+              "DocumentMoniker": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\CoreRazorApp.csproj",
+              "RelativeDocumentMoniker": "CoreRazorApp\\CoreRazorApp.csproj",
+              "ToolTip": "C:\\WiproTraining\\Day9\\CoreRazorApp\\CoreRazorApp\\CoreRazorApp.csproj",
+              "RelativeToolTip": "CoreRazorApp\\CoreRazorApp.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-01T18:53:08.939Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

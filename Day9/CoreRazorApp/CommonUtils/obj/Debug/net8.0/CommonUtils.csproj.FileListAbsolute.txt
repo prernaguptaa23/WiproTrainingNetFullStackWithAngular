@@ -1,0 +1,12 @@
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\bin\Debug\net8.0\CommonUtils.deps.json
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\bin\Debug\net8.0\CommonUtils.dll
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\bin\Debug\net8.0\CommonUtils.pdb
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\obj\Debug\net8.0\CommonUtils.GeneratedMSBuildEditorConfig.editorconfig
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\obj\Debug\net8.0\CommonUtils.AssemblyInfoInputs.cache
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\obj\Debug\net8.0\CommonUtils.AssemblyInfo.cs
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\obj\Debug\net8.0\CommonUtils.csproj.CoreCompileInputs.cache
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\obj\Debug\net8.0\CommonUtils.sourcelink.json
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\obj\Debug\net8.0\CommonUtils.dll
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\obj\Debug\net8.0\refint\CommonUtils.dll
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\obj\Debug\net8.0\CommonUtils.pdb
+C:\WiproTraining\Day9\CoreRazorApp\CommonUtils\obj\Debug\net8.0\ref\CommonUtils.dll

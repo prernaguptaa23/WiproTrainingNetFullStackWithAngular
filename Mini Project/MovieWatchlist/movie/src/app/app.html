@@ -1,0 +1,21 @@
+<div class="container my-4">
+  <h1 class="mb-4">🎬 Movie Watchlist</h1>
+
+  <!-- Movie Form -->
+  <app-movie-form
+      [movie]="selectedMovie"
+      (submitMovie)="onSubmit($event)"
+      (cancel)="onCancel()">
+  </app-movie-form>
+
+  <!-- Movie List -->
+  <app-movie-list
+      [movies]="movies"
+      (edit)="onEdit($event)"
+      (delete)="onDelete($event)"
+      (toggleWatched)="toggleWatched($event)">
+  </app-movie-list>
+
+  <!-- Loading & Error -->
+  <div *ngIf="loading" class="mt-3">Loading movies...</div>
+</div>

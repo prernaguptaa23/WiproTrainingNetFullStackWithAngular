@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\WiproTraining\\Day8\\EmailValidation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC59B08A-898C-4734-929A-72A7B85F0A32}|EmailxUnit.xUnit\\EmailxUnit.xUnit.csproj|c:\\wiprotraining\\day8\\emailvalidation\\emailxunit.xunit\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC59B08A-898C-4734-929A-72A7B85F0A32}|EmailxUnit.xUnit\\EmailxUnit.xUnit.csproj|solutionrelative:emailxunit.xunit\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E39D6E-368D-4D46-81E3-90A2A012D3EA}|EmailValidation\\EmailValidation.csproj|c:\\wiprotraining\\day8\\emailvalidation\\emailvalidation\\emailvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E39D6E-368D-4D46-81E3-90A2A012D3EA}|EmailValidation\\EmailValidation.csproj|solutionrelative:emailvalidation\\emailvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C94D3E-C027-46C6-9302-FAA09733067C}|Email.MSTestProject\\Email.MSTestProject.csproj|c:\\wiprotraining\\day8\\emailvalidation\\email.mstestproject\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86C94D3E-C027-46C6-9302-FAA09733067C}|Email.MSTestProject\\Email.MSTestProject.csproj|solutionrelative:email.mstestproject\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86C94D3E-C027-46C6-9302-FAA09733067C}|Email.MSTestProject\\Email.MSTestProject.csproj|c:\\wiprotraining\\day8\\emailvalidation\\email.mstestproject\\email.mstestproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{86C94D3E-C027-46C6-9302-FAA09733067C}|Email.MSTestProject\\Email.MSTestProject.csproj|solutionrelative:email.mstestproject\\email.mstestproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63E39D6E-368D-4D46-81E3-90A2A012D3EA}|EmailValidation\\EmailValidation.csproj|c:\\wiprotraining\\day8\\emailvalidation\\emailvalidation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63E39D6E-368D-4D46-81E3-90A2A012D3EA}|EmailValidation\\EmailValidation.csproj|solutionrelative:emailvalidation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 251,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day8\\EmailValidation\\EmailxUnit.xUnit\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "EmailxUnit.xUnit\\UnitTest1.cs",
+              "ToolTip": "C:\\WiproTraining\\Day8\\EmailValidation\\EmailxUnit.xUnit\\UnitTest1.cs",
+              "RelativeToolTip": "EmailxUnit.xUnit\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T10:05:57.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day8\\EmailValidation\\Email.MSTestProject\\Test1.cs",
+              "RelativeDocumentMoniker": "Email.MSTestProject\\Test1.cs",
+              "ToolTip": "C:\\WiproTraining\\Day8\\EmailValidation\\Email.MSTestProject\\Test1.cs",
+              "RelativeToolTip": "Email.MSTestProject\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:45:23.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailValidator.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day8\\EmailValidation\\EmailValidation\\EmailValidator.cs",
+              "RelativeDocumentMoniker": "EmailValidation\\EmailValidator.cs",
+              "ToolTip": "C:\\WiproTraining\\Day8\\EmailValidation\\EmailValidation\\EmailValidator.cs",
+              "RelativeToolTip": "EmailValidation\\EmailValidator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:32:40.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Email.MSTestProject",
+              "DocumentMoniker": "C:\\WiproTraining\\Day8\\EmailValidation\\Email.MSTestProject\\Email.MSTestProject.csproj",
+              "RelativeDocumentMoniker": "Email.MSTestProject\\Email.MSTestProject.csproj",
+              "ToolTip": "C:\\WiproTraining\\Day8\\EmailValidation\\Email.MSTestProject\\Email.MSTestProject.csproj",
+              "RelativeToolTip": "Email.MSTestProject\\Email.MSTestProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-28T10:21:50.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Day8\\EmailValidation\\EmailValidation\\Program.cs",
+              "RelativeDocumentMoniker": "EmailValidation\\Program.cs",
+              "ToolTip": "C:\\WiproTraining\\Day8\\EmailValidation\\EmailValidation\\Program.cs",
+              "RelativeToolTip": "EmailValidation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:26:07.751Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

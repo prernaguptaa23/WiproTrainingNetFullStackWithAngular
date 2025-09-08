@@ -1,0 +1,17 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewData["Title"] - Clothing Store</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header style="margin-bottom:12px">
+        <a asp-controller="Home" asp-action="Index">Home</a> |
+        <a asp-controller="Products" asp-action="Index">Products</a> |
+        <a asp-controller="Customers" asp-action="Register">Register</a>
+    </header>
+    <main class="container">
+        @RenderBody()
+    </main>
+</body>
+</html>

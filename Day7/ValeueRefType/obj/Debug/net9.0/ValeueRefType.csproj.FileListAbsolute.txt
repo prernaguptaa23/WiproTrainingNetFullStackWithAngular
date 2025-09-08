@@ -1,0 +1,15 @@
+C:\WiproTraining\Day7\ValeueRefType\obj\Debug\net9.0\ValeueRefType.GeneratedMSBuildEditorConfig.editorconfig
+C:\WiproTraining\Day7\ValeueRefType\obj\Debug\net9.0\ValeueRefType.AssemblyInfoInputs.cache
+C:\WiproTraining\Day7\ValeueRefType\obj\Debug\net9.0\ValeueRefType.AssemblyInfo.cs
+C:\WiproTraining\Day7\ValeueRefType\obj\Debug\net9.0\ValeueRefType.csproj.CoreCompileInputs.cache
+C:\WiproTraining\Day7\ValeueRefType\obj\Debug\net9.0\ValeueRefType.sourcelink.json
+C:\WiproTraining\Day7\ValeueRefType\bin\Debug\net9.0\ValeueRefType.exe
+C:\WiproTraining\Day7\ValeueRefType\bin\Debug\net9.0\ValeueRefType.deps.json
+C:\WiproTraining\Day7\ValeueRefType\bin\Debug\net9.0\ValeueRefType.runtimeconfig.json
+C:\WiproTraining\Day7\ValeueRefType\bin\Debug\net9.0\ValeueRefType.dll
+C:\WiproTraining\Day7\ValeueRefType\bin\Debug\net9.0\ValeueRefType.pdb
+C:\WiproTraining\Day7\ValeueRefType\obj\Debug\net9.0\ValeueRefType.dll
+C:\WiproTraining\Day7\ValeueRefType\obj\Debug\net9.0\refint\ValeueRefType.dll
+C:\WiproTraining\Day7\ValeueRefType\obj\Debug\net9.0\ValeueRefType.pdb
+C:\WiproTraining\Day7\ValeueRefType\obj\Debug\net9.0\ValeueRefType.genruntimeconfig.cache
+C:\WiproTraining\Day7\ValeueRefType\obj\Debug\net9.0\ref\ValeueRefType.dll

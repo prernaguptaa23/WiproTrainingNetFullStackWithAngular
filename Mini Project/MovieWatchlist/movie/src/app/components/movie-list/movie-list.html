@@ -1,0 +1,25 @@
+<div *ngIf="movies.length === 0" class="alert alert-warning">
+  No movies in your watchlist.
+</div>
+
+<ul class="list-group">
+  <li
+    *ngFor="let movie of movies"
+    class="list-group-item d-flex justify-content-between align-items-center"
+    [appWatchedHighlight]="movie.watched"
+    [ngClass]="{ 'list-group-item-success': movie.watched }"
+    [ngStyle]="{ 'font-style': movie.watched ? 'italic' : 'normal' }"
+  >
+    <div>
+      <strong>{{ movie.title | uppercase }}</strong> ({{ movie.year }})
+      <span class="ms-3">{{ movie.rating | ratingStars }}</span>
+    </div>
+    <div>
+      <button class="btn btn-sm btn-primary me-2" (click)="toggleWatched.emit(movie)">
+        {{ movie.watched ? 'Mark Unwatched' : 'Mark Watched' }}
+      </button>
+      <button class="btn btn-sm btn-warning me-2" (click)="edit.emit(movie)">Edit</button>
+      <button class="btn btn-sm btn-danger" (click)="delete.emit(movie.id)">Delete</button>
+    </div>
+  </li>
+</ul>

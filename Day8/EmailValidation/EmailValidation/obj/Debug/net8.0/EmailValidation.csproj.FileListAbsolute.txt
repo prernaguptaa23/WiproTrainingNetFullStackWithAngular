@@ -1,0 +1,15 @@
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\obj\Debug\net8.0\EmailValidation.GeneratedMSBuildEditorConfig.editorconfig
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\obj\Debug\net8.0\EmailValidation.AssemblyInfoInputs.cache
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\obj\Debug\net8.0\EmailValidation.AssemblyInfo.cs
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\obj\Debug\net8.0\EmailValidation.csproj.CoreCompileInputs.cache
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\obj\Debug\net8.0\EmailValidation.sourcelink.json
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\bin\Debug\net8.0\EmailValidation.exe
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\bin\Debug\net8.0\EmailValidation.deps.json
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\bin\Debug\net8.0\EmailValidation.runtimeconfig.json
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\bin\Debug\net8.0\EmailValidation.dll
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\bin\Debug\net8.0\EmailValidation.pdb
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\obj\Debug\net8.0\EmailValidation.dll
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\obj\Debug\net8.0\refint\EmailValidation.dll
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\obj\Debug\net8.0\EmailValidation.pdb
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\obj\Debug\net8.0\EmailValidation.genruntimeconfig.cache
+C:\WiproTraining\Day8\EmailValidation\EmailValidation\obj\Debug\net8.0\ref\EmailValidation.dll

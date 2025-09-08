@@ -1,0 +1,14 @@
+﻿@model MVCExample.Data.Doctor
+
+<form action="Edit" method="post">
+    <div>
+        @Html.HiddenFor(e => e.Id)
+        <label>@Html.DisplayNameFor(e => e.Name)</label>
+        @Html.TextBoxFor(e => e.Name)
+    </div>
+    <div>
+        <label>@Html.DisplayNameFor(e => e.Specialization)</label>
+        <p>@Html.TextBoxFor(e => e.Specialization)</p>
+    </div>
+    <div><input type="submit" class="btn btn-primary" /></div>
+</form>

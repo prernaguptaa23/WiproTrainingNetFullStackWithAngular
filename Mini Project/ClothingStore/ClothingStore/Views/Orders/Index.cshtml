@@ -1,0 +1,16 @@
+﻿@model List<(ClothModels.Product product, int quantity)>
+@{
+    ViewData["Title"] = "Orders";
+}
+<h2>Orders for Customer @ViewBag.CustomerId</h2>
+@if (TempData["msg"] != null)
+{
+    <p>@TempData["msg"]</p>
+}
+<table>
+    <tr><th>Product</th><th>Qty</th><th>Price</th></tr>
+    @foreach (var it in Model)
+    {
+        <tr><td>@it.product.Name</td><td>@it.quantity</td><td>@it.product.Price</td></tr>
+    }
+</table>

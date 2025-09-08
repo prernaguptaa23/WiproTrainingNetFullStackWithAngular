@@ -1,0 +1,12 @@
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\bin\Debug\net8.0\ClothUtil.deps.json
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\bin\Debug\net8.0\ClothUtil.dll
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\bin\Debug\net8.0\ClothUtil.pdb
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\obj\Debug\net8.0\ClothUtil.GeneratedMSBuildEditorConfig.editorconfig
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\obj\Debug\net8.0\ClothUtil.AssemblyInfoInputs.cache
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\obj\Debug\net8.0\ClothUtil.AssemblyInfo.cs
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\obj\Debug\net8.0\ClothUtil.csproj.CoreCompileInputs.cache
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\obj\Debug\net8.0\ClothUtil.sourcelink.json
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\obj\Debug\net8.0\ClothUtil.dll
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\obj\Debug\net8.0\refint\ClothUtil.dll
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\obj\Debug\net8.0\ClothUtil.pdb
+C:\WiproTraining\Mini Project\ClothingStore\ClothUtil\obj\Debug\net8.0\ref\ClothUtil.dll

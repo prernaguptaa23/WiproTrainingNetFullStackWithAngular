@@ -1,0 +1,15 @@
+C:\WiproTraining\Day7\Tuple_Deconstruction\bin\Debug\net9.0\Tuple_Deconstruction.exe
+C:\WiproTraining\Day7\Tuple_Deconstruction\bin\Debug\net9.0\Tuple_Deconstruction.deps.json
+C:\WiproTraining\Day7\Tuple_Deconstruction\bin\Debug\net9.0\Tuple_Deconstruction.runtimeconfig.json
+C:\WiproTraining\Day7\Tuple_Deconstruction\bin\Debug\net9.0\Tuple_Deconstruction.dll
+C:\WiproTraining\Day7\Tuple_Deconstruction\bin\Debug\net9.0\Tuple_Deconstruction.pdb
+C:\WiproTraining\Day7\Tuple_Deconstruction\obj\Debug\net9.0\Tuple_Deconstruction.GeneratedMSBuildEditorConfig.editorconfig
+C:\WiproTraining\Day7\Tuple_Deconstruction\obj\Debug\net9.0\Tuple_Deconstruction.AssemblyInfoInputs.cache
+C:\WiproTraining\Day7\Tuple_Deconstruction\obj\Debug\net9.0\Tuple_Deconstruction.AssemblyInfo.cs
+C:\WiproTraining\Day7\Tuple_Deconstruction\obj\Debug\net9.0\Tuple_Deconstruction.csproj.CoreCompileInputs.cache
+C:\WiproTraining\Day7\Tuple_Deconstruction\obj\Debug\net9.0\Tuple_Deconstruction.sourcelink.json
+C:\WiproTraining\Day7\Tuple_Deconstruction\obj\Debug\net9.0\Tuple_Deconstruction.dll
+C:\WiproTraining\Day7\Tuple_Deconstruction\obj\Debug\net9.0\refint\Tuple_Deconstruction.dll
+C:\WiproTraining\Day7\Tuple_Deconstruction\obj\Debug\net9.0\Tuple_Deconstruction.pdb
+C:\WiproTraining\Day7\Tuple_Deconstruction\obj\Debug\net9.0\Tuple_Deconstruction.genruntimeconfig.cache
+C:\WiproTraining\Day7\Tuple_Deconstruction\obj\Debug\net9.0\ref\Tuple_Deconstruction.dll

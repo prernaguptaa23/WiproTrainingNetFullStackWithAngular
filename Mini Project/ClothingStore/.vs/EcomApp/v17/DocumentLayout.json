@@ -1,0 +1,615 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\WiproTraining\\Mini Project\\ClothingStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6A5BF57-4309-4375-9AA2-549E32E421A6}|ClothRepository\\ClothRepository.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothrepository\\ecomdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6A5BF57-4309-4375-9AA2-549E32E421A6}|ClothRepository\\ClothRepository.csproj|solutionrelative:clothrepository\\ecomdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B497A7-F216-4AA2-BAF4-3DFBB5557973}|ClothModels\\ClothModels.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothmodels\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39B497A7-F216-4AA2-BAF4-3DFBB5557973}|ClothModels\\ClothModels.csproj|solutionrelative:clothmodels\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\carts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\carts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\controllers\\customer\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\controllers\\customer\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B497A7-F216-4AA2-BAF4-3DFBB5557973}|ClothModels\\ClothModels.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothmodels\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39B497A7-F216-4AA2-BAF4-3DFBB5557973}|ClothModels\\ClothModels.csproj|solutionrelative:clothmodels\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B497A7-F216-4AA2-BAF4-3DFBB5557973}|ClothModels\\ClothModels.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothmodels\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39B497A7-F216-4AA2-BAF4-3DFBB5557973}|ClothModels\\ClothModels.csproj|solutionrelative:clothmodels\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\controllers\\order\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\controllers\\order\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\controllers\\cart\\cartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\controllers\\cart\\cartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\controllers\\product\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\controllers\\product\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\orderitems\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\orderitems\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\orderitems\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\orderitems\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\orderitems\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\orderitems\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\orderitems\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\orderitems\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\views\\orderitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\views\\orderitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B497A7-F216-4AA2-BAF4-3DFBB5557973}|ClothModels\\ClothModels.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothmodels\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39B497A7-F216-4AA2-BAF4-3DFBB5557973}|ClothModels\\ClothModels.csproj|solutionrelative:clothmodels\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B497A7-F216-4AA2-BAF4-3DFBB5557973}|ClothModels\\ClothModels.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothmodels\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39B497A7-F216-4AA2-BAF4-3DFBB5557973}|ClothModels\\ClothModels.csproj|solutionrelative:clothmodels\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\controllers\\orderitem\\orderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\controllers\\orderitem\\orderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6A5BF57-4309-4375-9AA2-549E32E421A6}|ClothRepository\\ClothRepository.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothrepository\\orderprocessrrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6A5BF57-4309-4375-9AA2-549E32E421A6}|ClothRepository\\ClothRepository.csproj|solutionrelative:clothrepository\\orderprocessrrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothingstore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD6B90BF-9BCE-4ECE-986E-623464F21716}|ClothingStore\\ClothingStore.csproj|solutionrelative:clothingstore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6A5BF57-4309-4375-9AA2-549E32E421A6}|ClothRepository\\ClothRepository.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothrepository\\iorderprocessrrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6A5BF57-4309-4375-9AA2-549E32E421A6}|ClothRepository\\ClothRepository.csproj|solutionrelative:clothrepository\\iorderprocessrrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52369545-BBFF-4D19-BE78-C6ED7F62DEAD}|ClothExceptions\\ClothExceptions.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothexceptions\\productnotfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52369545-BBFF-4D19-BE78-C6ED7F62DEAD}|ClothExceptions\\ClothExceptions.csproj|solutionrelative:clothexceptions\\productnotfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52369545-BBFF-4D19-BE78-C6ED7F62DEAD}|ClothExceptions\\ClothExceptions.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothexceptions\\ordernotfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52369545-BBFF-4D19-BE78-C6ED7F62DEAD}|ClothExceptions\\ClothExceptions.csproj|solutionrelative:clothexceptions\\ordernotfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52369545-BBFF-4D19-BE78-C6ED7F62DEAD}|ClothExceptions\\ClothExceptions.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothexceptions\\customernotfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52369545-BBFF-4D19-BE78-C6ED7F62DEAD}|ClothExceptions\\ClothExceptions.csproj|solutionrelative:clothexceptions\\customernotfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D7D850-B3CD-4860-AB48-F884D3D3A44C}|ClothUtil\\ClothUtil.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothutil\\dbpropertyutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D7D850-B3CD-4860-AB48-F884D3D3A44C}|ClothUtil\\ClothUtil.csproj|solutionrelative:clothutil\\dbpropertyutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69D7D850-B3CD-4860-AB48-F884D3D3A44C}|ClothUtil\\ClothUtil.csproj|c:\\wiprotraining\\mini project\\clothingstore\\clothutil\\dbconnutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69D7D850-B3CD-4860-AB48-F884D3D3A44C}|ClothUtil\\ClothUtil.csproj|solutionrelative:clothutil\\dbconnutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Carts\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\Carts\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Carts\\Index.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\Carts\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:20:47.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:11:07.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EcomDbContext.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothRepository\\EcomDbContext.cs",
+              "RelativeDocumentMoniker": "ClothRepository\\EcomDbContext.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothRepository\\EcomDbContext.cs",
+              "RelativeToolTip": "ClothRepository\\EcomDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T08:20:40.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothModels\\Cart.cs",
+              "RelativeDocumentMoniker": "ClothModels\\Cart.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothModels\\Cart.cs",
+              "RelativeToolTip": "ClothModels\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:44:32.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:26:24.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\Customers\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:20:33.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\Customer\\CustomersController.cs",
+              "RelativeDocumentMoniker": "ClothingStore\\Controllers\\Customer\\CustomersController.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\Customer\\CustomersController.cs",
+              "RelativeToolTip": "ClothingStore\\Controllers\\Customer\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T09:58:24.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothModels\\Product.cs",
+              "RelativeDocumentMoniker": "ClothModels\\Product.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothModels\\Product.cs",
+              "RelativeToolTip": "ClothModels\\Product.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:44:18.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothModels\\Customer.cs",
+              "RelativeDocumentMoniker": "ClothModels\\Customer.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothModels\\Customer.cs",
+              "RelativeToolTip": "ClothModels\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:30:05.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:21:02.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\Order\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ClothingStore\\Controllers\\Order\\OrdersController.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\Order\\OrdersController.cs",
+              "RelativeToolTip": "ClothingStore\\Controllers\\Order\\OrdersController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:00:25.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartsController.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\Cart\\CartsController.cs",
+              "RelativeDocumentMoniker": "ClothingStore\\Controllers\\Cart\\CartsController.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\Cart\\CartsController.cs",
+              "RelativeToolTip": "ClothingStore\\Controllers\\Cart\\CartsController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswBYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T09:51:23.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:10:44.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\Product\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ClothingStore\\Controllers\\Product\\ProductsController.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\Product\\ProductsController.cs",
+              "RelativeToolTip": "ClothingStore\\Controllers\\Product\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:07:39.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ClothingStore\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ClothingStore\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:08:30.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T08:31:00.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T08:31:19.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\OrderItems\\Create.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\OrderItems\\Create.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\OrderItems\\Create.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\OrderItems\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:05:54.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\OrderItems\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\OrderItems\\Delete.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\OrderItems\\Delete.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\OrderItems\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:05:47.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\OrderItems\\Details.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\OrderItems\\Details.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\OrderItems\\Details.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\OrderItems\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:05:35.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\OrderItems\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\OrderItems\\Edit.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\OrderItems\\Edit.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\OrderItems\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:05:26.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\OrderItems\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClothingStore\\Views\\OrderItems\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Views\\OrderItems\\Index.cshtml",
+              "RelativeToolTip": "ClothingStore\\Views\\OrderItems\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T10:05:13.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderItemsController.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\OrderItem\\OrderItemsController.cs",
+              "RelativeDocumentMoniker": "ClothingStore\\Controllers\\OrderItem\\OrderItemsController.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Controllers\\OrderItem\\OrderItemsController.cs",
+              "RelativeToolTip": "ClothingStore\\Controllers\\OrderItem\\OrderItemsController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAhwDwAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:01:42.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothModels\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ClothModels\\OrderItem.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothModels\\OrderItem.cs",
+              "RelativeToolTip": "ClothModels\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:45:22.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothModels\\Order.cs",
+              "RelativeDocumentMoniker": "ClothModels\\Order.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothModels\\Order.cs",
+              "RelativeToolTip": "ClothModels\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:44:57.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Program.cs",
+              "RelativeDocumentMoniker": "ClothingStore\\Program.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\Program.cs",
+              "RelativeToolTip": "ClothingStore\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T08:27:04.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderProcessrRepo.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothRepository\\OrderProcessrRepo.cs",
+              "RelativeDocumentMoniker": "ClothRepository\\OrderProcessrRepo.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothRepository\\OrderProcessrRepo.cs",
+              "RelativeToolTip": "ClothRepository\\OrderProcessrRepo.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:49:08.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ClothingStore\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ClothingStore\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-21T08:33:34.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\appsettings.json",
+              "RelativeDocumentMoniker": "ClothingStore\\appsettings.json",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothingStore\\appsettings.json",
+              "RelativeToolTip": "ClothingStore\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-21T08:25:59.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CustomerNotFound.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothExceptions\\CustomerNotFound.cs",
+              "RelativeDocumentMoniker": "ClothExceptions\\CustomerNotFound.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothExceptions\\CustomerNotFound.cs",
+              "RelativeToolTip": "ClothExceptions\\CustomerNotFound.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:42:14.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProductNotFound.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothExceptions\\ProductNotFound.cs",
+              "RelativeDocumentMoniker": "ClothExceptions\\ProductNotFound.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothExceptions\\ProductNotFound.cs",
+              "RelativeToolTip": "ClothExceptions\\ProductNotFound.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:46:35.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderNotFound.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothExceptions\\OrderNotFound.cs",
+              "RelativeDocumentMoniker": "ClothExceptions\\OrderNotFound.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothExceptions\\OrderNotFound.cs",
+              "RelativeToolTip": "ClothExceptions\\OrderNotFound.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:46:54.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IOrderProcessrRepo.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothRepository\\IOrderProcessrRepo.cs",
+              "RelativeDocumentMoniker": "ClothRepository\\IOrderProcessrRepo.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothRepository\\IOrderProcessrRepo.cs",
+              "RelativeToolTip": "ClothRepository\\IOrderProcessrRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:27:58.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DBPropertyUtil.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothUtil\\DBPropertyUtil.cs",
+              "RelativeDocumentMoniker": "ClothUtil\\DBPropertyUtil.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothUtil\\DBPropertyUtil.cs",
+              "RelativeToolTip": "ClothUtil\\DBPropertyUtil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:49:54.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DBConnUtil.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothUtil\\DBConnUtil.cs",
+              "RelativeDocumentMoniker": "ClothUtil\\DBConnUtil.cs",
+              "ToolTip": "C:\\WiproTraining\\Mini Project\\ClothingStore\\ClothUtil\\DBConnUtil.cs",
+              "RelativeToolTip": "ClothUtil\\DBConnUtil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:43:03.87Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

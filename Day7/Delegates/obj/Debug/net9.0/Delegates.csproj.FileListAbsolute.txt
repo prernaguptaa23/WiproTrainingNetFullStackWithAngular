@@ -1,0 +1,15 @@
+C:\WiproTraining\Day7\Delegates\bin\Debug\net9.0\Delegates.exe
+C:\WiproTraining\Day7\Delegates\bin\Debug\net9.0\Delegates.deps.json
+C:\WiproTraining\Day7\Delegates\bin\Debug\net9.0\Delegates.runtimeconfig.json
+C:\WiproTraining\Day7\Delegates\bin\Debug\net9.0\Delegates.dll
+C:\WiproTraining\Day7\Delegates\bin\Debug\net9.0\Delegates.pdb
+C:\WiproTraining\Day7\Delegates\obj\Debug\net9.0\Delegates.GeneratedMSBuildEditorConfig.editorconfig
+C:\WiproTraining\Day7\Delegates\obj\Debug\net9.0\Delegates.AssemblyInfoInputs.cache
+C:\WiproTraining\Day7\Delegates\obj\Debug\net9.0\Delegates.AssemblyInfo.cs
+C:\WiproTraining\Day7\Delegates\obj\Debug\net9.0\Delegates.csproj.CoreCompileInputs.cache
+C:\WiproTraining\Day7\Delegates\obj\Debug\net9.0\Delegates.sourcelink.json
+C:\WiproTraining\Day7\Delegates\obj\Debug\net9.0\Delegates.dll
+C:\WiproTraining\Day7\Delegates\obj\Debug\net9.0\refint\Delegates.dll
+C:\WiproTraining\Day7\Delegates\obj\Debug\net9.0\Delegates.pdb
+C:\WiproTraining\Day7\Delegates\obj\Debug\net9.0\Delegates.genruntimeconfig.cache
+C:\WiproTraining\Day7\Delegates\obj\Debug\net9.0\ref\Delegates.dll

@@ -1,0 +1,15 @@
+C:\WiproTraining\Day7\LocalFunc\bin\Debug\net9.0\LocalFunc.exe
+C:\WiproTraining\Day7\LocalFunc\bin\Debug\net9.0\LocalFunc.deps.json
+C:\WiproTraining\Day7\LocalFunc\bin\Debug\net9.0\LocalFunc.runtimeconfig.json
+C:\WiproTraining\Day7\LocalFunc\bin\Debug\net9.0\LocalFunc.dll
+C:\WiproTraining\Day7\LocalFunc\bin\Debug\net9.0\LocalFunc.pdb
+C:\WiproTraining\Day7\LocalFunc\obj\Debug\net9.0\LocalFunc.GeneratedMSBuildEditorConfig.editorconfig
+C:\WiproTraining\Day7\LocalFunc\obj\Debug\net9.0\LocalFunc.AssemblyInfoInputs.cache
+C:\WiproTraining\Day7\LocalFunc\obj\Debug\net9.0\LocalFunc.AssemblyInfo.cs
+C:\WiproTraining\Day7\LocalFunc\obj\Debug\net9.0\LocalFunc.csproj.CoreCompileInputs.cache
+C:\WiproTraining\Day7\LocalFunc\obj\Debug\net9.0\LocalFunc.sourcelink.json
+C:\WiproTraining\Day7\LocalFunc\obj\Debug\net9.0\LocalFunc.dll
+C:\WiproTraining\Day7\LocalFunc\obj\Debug\net9.0\refint\LocalFunc.dll
+C:\WiproTraining\Day7\LocalFunc\obj\Debug\net9.0\LocalFunc.pdb
+C:\WiproTraining\Day7\LocalFunc\obj\Debug\net9.0\LocalFunc.genruntimeconfig.cache
+C:\WiproTraining\Day7\LocalFunc\obj\Debug\net9.0\ref\LocalFunc.dll

@@ -1,0 +1,15 @@
+C:\WiproTraining\LINQ queries\Linq\Linq\bin\Debug\net8.0\Linq.exe
+C:\WiproTraining\LINQ queries\Linq\Linq\bin\Debug\net8.0\Linq.deps.json
+C:\WiproTraining\LINQ queries\Linq\Linq\bin\Debug\net8.0\Linq.runtimeconfig.json
+C:\WiproTraining\LINQ queries\Linq\Linq\bin\Debug\net8.0\Linq.dll
+C:\WiproTraining\LINQ queries\Linq\Linq\bin\Debug\net8.0\Linq.pdb
+C:\WiproTraining\LINQ queries\Linq\Linq\obj\Debug\net8.0\Linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\WiproTraining\LINQ queries\Linq\Linq\obj\Debug\net8.0\Linq.AssemblyInfoInputs.cache
+C:\WiproTraining\LINQ queries\Linq\Linq\obj\Debug\net8.0\Linq.AssemblyInfo.cs
+C:\WiproTraining\LINQ queries\Linq\Linq\obj\Debug\net8.0\Linq.csproj.CoreCompileInputs.cache
+C:\WiproTraining\LINQ queries\Linq\Linq\obj\Debug\net8.0\Linq.sourcelink.json
+C:\WiproTraining\LINQ queries\Linq\Linq\obj\Debug\net8.0\Linq.dll
+C:\WiproTraining\LINQ queries\Linq\Linq\obj\Debug\net8.0\refint\Linq.dll
+C:\WiproTraining\LINQ queries\Linq\Linq\obj\Debug\net8.0\Linq.pdb
+C:\WiproTraining\LINQ queries\Linq\Linq\obj\Debug\net8.0\Linq.genruntimeconfig.cache
+C:\WiproTraining\LINQ queries\Linq\Linq\obj\Debug\net8.0\ref\Linq.dll

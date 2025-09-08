@@ -1,0 +1,363 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\WiproTraining\\ADONet\\HRIS App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BC5738-C590-45E8-9B71-BA26A22BB291}|Services\\Services.csproj|c:\\wiprotraining\\adonet\\hris app\\services\\iserviceclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BC5738-C590-45E8-9B71-BA26A22BB291}|Services\\Services.csproj|solutionrelative:services\\iserviceclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|c:\\wiprotraining\\adonet\\hris app\\hris app\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|solutionrelative:hris app\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\repos\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\repos\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\repos\\repogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\repos\\repogeneric.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\repos\\dept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\repos\\dept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|c:\\wiprotraining\\adonet\\hris app\\hris app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|solutionrelative:hris app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BC5738-C590-45E8-9B71-BA26A22BB291}|Services\\Services.csproj|c:\\wiprotraining\\adonet\\hris app\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BC5738-C590-45E8-9B71-BA26A22BB291}|Services\\Services.csproj|solutionrelative:services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557469A2-8D72-4874-80A3-C45FDC5B624D}|ClassLibrary1\\Models.csproj|c:\\wiprotraining\\adonet\\hris app\\classlibrary1\\hrismodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557469A2-8D72-4874-80A3-C45FDC5B624D}|ClassLibrary1\\Models.csproj|solutionrelative:classlibrary1\\hrismodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\migrations\\20250825045403_first.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\migrations\\20250825045403_first.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\migrations\\20250825045403_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\migrations\\20250825045403_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\migrations\\repocontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\migrations\\repocontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|c:\\wiprotraining\\adonet\\hris app\\hris app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|solutionrelative:hris app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\repos\\iemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\repos\\iemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\repos\\emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\repos\\emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\repos\\idept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\repos\\idept.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\repocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\repocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|c:\\wiprotraining\\adonet\\hris app\\hris app\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|solutionrelative:hris app\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|c:\\wiprotraining\\adonet\\hris app\\hris app\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|solutionrelative:hris app\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|c:\\wiprotraining\\adonet\\hris app\\repocontext\\repos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3F64A3C4-E178-460D-8155-1D99B7043A45}|RepoContext\\Repos.csproj|solutionrelative:repocontext\\repos.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BC5738-C590-45E8-9B71-BA26A22BB291}|Services\\Services.csproj|c:\\wiprotraining\\adonet\\hris app\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BC5738-C590-45E8-9B71-BA26A22BB291}|Services\\Services.csproj|solutionrelative:services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|c:\\wiprotraining\\adonet\\hris app\\hris app\\hris app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FD781F25-C7EA-41D1-9F7B-29479BE947D5}|HRIS App\\HRIS App.csproj|solutionrelative:hris app\\hris app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IServiceClass.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\Services\\IServiceClass.cs",
+              "RelativeDocumentMoniker": "Services\\IServiceClass.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\Services\\IServiceClass.cs",
+              "RelativeToolTip": "Services\\IServiceClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T04:24:30.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "HRIS App\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "HRIS App\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:19:56.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\Patient.cs",
+              "RelativeDocumentMoniker": "RepoContext\\Repos\\Patient.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\Patient.cs",
+              "RelativeToolTip": "RepoContext\\Repos\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T03:45:47.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "repogeneric.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\repogeneric.cs",
+              "RelativeDocumentMoniker": "RepoContext\\Repos\\repogeneric.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\repogeneric.cs",
+              "RelativeToolTip": "RepoContext\\Repos\\repogeneric.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T04:04:26.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dept.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\Dept.cs",
+              "RelativeDocumentMoniker": "RepoContext\\Repos\\Dept.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\Dept.cs",
+              "RelativeToolTip": "RepoContext\\Repos\\Dept.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:03:29.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\Program.cs",
+              "RelativeDocumentMoniker": "HRIS App\\Program.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\Program.cs",
+              "RelativeToolTip": "HRIS App\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:35:55.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "Services\\DepartmentService.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "Services\\DepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:12:20.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HRISModels.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\ClassLibrary1\\HRISModels.cs",
+              "RelativeDocumentMoniker": "ClassLibrary1\\HRISModels.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\ClassLibrary1\\HRISModels.cs",
+              "RelativeToolTip": "ClassLibrary1\\HRISModels.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:49:25.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250825045403_first.Designer.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Migrations\\20250825045403_first.Designer.cs",
+              "RelativeDocumentMoniker": "RepoContext\\Migrations\\20250825045403_first.Designer.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Migrations\\20250825045403_first.Designer.cs",
+              "RelativeToolTip": "RepoContext\\Migrations\\20250825045403_first.Designer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:55:03.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250825045403_first.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Migrations\\20250825045403_first.cs",
+              "RelativeDocumentMoniker": "RepoContext\\Migrations\\20250825045403_first.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Migrations\\20250825045403_first.cs",
+              "RelativeToolTip": "RepoContext\\Migrations\\20250825045403_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:54:04.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RepoContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Migrations\\RepoContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "RepoContext\\Migrations\\RepoContextModelSnapshot.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Migrations\\RepoContextModelSnapshot.cs",
+              "RelativeToolTip": "RepoContext\\Migrations\\RepoContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:55:19.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\appsettings.json",
+              "RelativeDocumentMoniker": "HRIS App\\appsettings.json",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\appsettings.json",
+              "RelativeToolTip": "HRIS App\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T04:33:17.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IEmp.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\IEmp.cs",
+              "RelativeDocumentMoniker": "RepoContext\\Repos\\IEmp.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\IEmp.cs",
+              "RelativeToolTip": "RepoContext\\Repos\\IEmp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:03:12.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Emp.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\Emp.cs",
+              "RelativeDocumentMoniker": "RepoContext\\Repos\\Emp.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\Emp.cs",
+              "RelativeToolTip": "RepoContext\\Repos\\Emp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:03:42.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IDept.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\IDept.cs",
+              "RelativeDocumentMoniker": "RepoContext\\Repos\\IDept.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos\\IDept.cs",
+              "RelativeToolTip": "RepoContext\\Repos\\IDept.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:02:44.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RepoContext.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\RepoContext.cs",
+              "RelativeDocumentMoniker": "RepoContext\\RepoContext.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\RepoContext.cs",
+              "RelativeToolTip": "RepoContext\\RepoContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:51:22.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "HRIS App\\Views\\Department\\Index.cshtml",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "HRIS App\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T04:50:00.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\Views\\Department\\Create.cshtml",
+              "RelativeDocumentMoniker": "HRIS App\\Views\\Department\\Create.cshtml",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\Views\\Department\\Create.cshtml",
+              "RelativeToolTip": "HRIS App\\Views\\Department\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T05:18:35.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Repos.csproj",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos.csproj",
+              "RelativeDocumentMoniker": "RepoContext\\Repos.csproj",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\RepoContext\\Repos.csproj",
+              "RelativeToolTip": "RepoContext\\Repos.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-25T04:54:48.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Services\\EmployeeService.cs",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T04:12:41.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "HRIS App.csproj",
+              "DocumentMoniker": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\HRIS App.csproj",
+              "RelativeDocumentMoniker": "HRIS App\\HRIS App.csproj",
+              "ToolTip": "C:\\WiproTraining\\ADONet\\HRIS App\\HRIS App\\HRIS App.csproj",
+              "RelativeToolTip": "HRIS App\\HRIS App.csproj",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-25T04:18:08.51Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
